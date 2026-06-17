@@ -1,0 +1,14 @@
+Ref,Value,Type,Package,Qty,Supplier,Notes
+C_high_L,10nF,WIMA MKS2 or FKP2,Radial 5mm pitch,1,Mouser / DigiKey,High-pass series cap left channel — 63V or 100V rating
+C_high_R,10nF,WIMA MKS2 or FKP2,Radial 5mm pitch,1,Mouser / DigiKey,High-pass series cap right channel — 63V or 100V rating
+R_low_L,2.4kΩ,Metal film 1% 0.25W,Axial,1,Mouser / DigiKey,Low-pass series resistor left channel — E96 value
+R_low_R,2.4kΩ,Metal film 1% 0.25W,Axial,1,Mouser / DigiKey,Low-pass series resistor right channel — E96 value
+C_low_L,22nF,WIMA MKS2 or FKP2,Radial 5mm pitch,1,Mouser / DigiKey,Low-pass shunt cap left channel — 63V or 100V rating
+C_low_R,22nF,WIMA MKS2 or FKP2,Radial 5mm pitch,1,Mouser / DigiKey,Low-pass shunt cap right channel — 63V or 100V rating
+J1,RCA socket,Chassis-mount insulated,Panel,1,,Input left
+J2,RCA socket,Chassis-mount insulated,Panel,1,,Input right
+J3,RCA socket,Chassis-mount insulated,Panel,1,,Output left HF (tweeter amp)
+J4,RCA socket,Chassis-mount insulated,Panel,1,,Output left LF (woofer amp)
+J5,RCA socket,Chassis-mount insulated,Panel,1,,Output right HF (tweeter amp)
+J6,RCA socket,Chassis-mount insulated,Panel,1,,Output right LF (woofer amp)
+ENC,Hammond 1590A,Die-cast aluminium enclosure,,1,Mouser / Hammond,92×38×31mm

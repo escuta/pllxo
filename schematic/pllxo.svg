@@ -1,0 +1,87 @@
+<svg width="100%" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>PLLXO schematic — passive line-level crossover, one channel</title>
+<desc>Circuit diagram showing a single-channel passive line-level crossover with a series capacitor (10nF) to the high-frequency amplifier and a series resistor (2.4kΩ) plus shunt capacitor (22nF) to the low-frequency amplifier.</desc>
+
+<style>
+  text { font-family: sans-serif; fill: #333; }
+  .label-main { font-size: 14px; font-weight: 600; }
+  .label-sub  { font-size: 12px; fill: #666; }
+  .label-ann  { font-size: 11px; fill: #888; font-style: italic; }
+  .wire       { stroke: #444; stroke-width: 1.5; fill: none; }
+  .wire-gnd   { stroke: #888; stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+  .cap-plate  { stroke: #444; stroke-width: 2.5; fill: none; }
+  .resistor   { stroke: #444; stroke-width: 1.5; fill: none; }
+  .box-teal   { fill: #e1f5ee; stroke: #0f6e56; stroke-width: 0.8; }
+  .box-purple { fill: #eeedfe; stroke: #534ab7; stroke-width: 0.8; }
+  .box-coral  { fill: #faece7; stroke: #993c1d; stroke-width: 0.8; }
+  .text-teal  { fill: #085041; }
+  .text-purple { fill: #3c3489; }
+  .text-coral { fill: #712b13; }
+</style>
+
+<!-- Title -->
+<text x="340" y="36" text-anchor="middle" class="label-main" style="font-size:15px">Passive line-level crossover — one channel</text>
+
+<!-- Input label box -->
+<rect x="40" y="200" width="110" height="44" rx="6" class="box-teal"/>
+<text x="95" y="218" text-anchor="middle" class="label-main text-teal">Preamp out</text>
+<text x="95" y="234" text-anchor="middle" class="label-sub text-teal">Quad 34 (~500Ω)</text>
+
+<!-- Wire from input to junction -->
+<line x1="150" y1="222" x2="250" y2="222" class="wire"/>
+
+<!-- Junction dot -->
+<circle cx="250" cy="222" r="4" fill="#444"/>
+
+<!-- HIGH-PASS BRANCH -->
+<line x1="250" y1="222" x2="250" y2="130" class="wire"/>
+<line x1="250" y1="130" x2="320" y2="130" class="wire"/>
+<line x1="320" y1="112" x2="320" y2="148" class="cap-plate"/>
+<line x1="332" y1="112" x2="332" y2="148" class="cap-plate"/>
+<line x1="332" y1="130" x2="460" y2="130" class="wire"/>
+
+<text x="326" y="98" text-anchor="middle" class="label-main">C_high</text>
+<text x="326" y="112" text-anchor="middle" class="label-sub">10 nF</text>
+
+<rect x="460" y="108" width="170" height="44" rx="6" class="box-purple"/>
+<text x="545" y="126" text-anchor="middle" class="label-main text-purple">Tweeter amp</text>
+<text x="545" y="142" text-anchor="middle" class="label-sub text-purple">Quad 303 HF (22kΩ)</text>
+<text x="545" y="168" text-anchor="middle" class="label-ann">f −3dB ≈ 723 Hz · 6 dB/oct</text>
+
+<!-- LOW-PASS BRANCH -->
+<line x1="250" y1="222" x2="250" y2="310" class="wire"/>
+<line x1="250" y1="310" x2="300" y2="310" class="wire"/>
+<rect x="300" y="298" width="68" height="24" rx="3" class="resistor"/>
+<text x="334" y="290" text-anchor="middle" class="label-main">R_low</text>
+<text x="334" y="278" text-anchor="middle" class="label-sub">2.4 kΩ</text>
+<line x1="368" y1="310" x2="430" y2="310" class="wire"/>
+<circle cx="430" cy="310" r="4" fill="#444"/>
+<line x1="430" y1="310" x2="460" y2="310" class="wire"/>
+
+<rect x="460" y="288" width="170" height="44" rx="6" class="box-coral"/>
+<text x="545" y="306" text-anchor="middle" class="label-main text-coral">Woofer amp</text>
+<text x="545" y="322" text-anchor="middle" class="label-sub text-coral">Quad 303 LF (22kΩ)</text>
+<text x="545" y="348" text-anchor="middle" class="label-ann">f −3dB ≈ 3.3 kHz · 6 dB/oct</text>
+
+<!-- SHUNT CAPACITOR C_low -->
+<line x1="430" y1="310" x2="430" y2="370" class="wire"/>
+<line x1="412" y1="370" x2="448" y2="370" class="cap-plate"/>
+<line x1="412" y1="382" x2="448" y2="382" class="cap-plate"/>
+<line x1="430" y1="382" x2="430" y2="420" class="wire"/>
+<text x="460" y="372" text-anchor="start" class="label-main">C_low</text>
+<text x="460" y="386" text-anchor="start" class="label-sub">22 nF</text>
+
+<!-- Ground symbol -->
+<line x1="410" y1="420" x2="450" y2="420" stroke="#444" stroke-width="2" fill="none"/>
+<line x1="416" y1="428" x2="444" y2="428" stroke="#444" stroke-width="1.5" fill="none"/>
+<line x1="421" y1="436" x2="439" y2="436" stroke="#444" stroke-width="1" fill="none"/>
+<text x="430" y="452" text-anchor="middle" class="label-sub">GND</text>
+
+<!-- Ground return bus -->
+<line x1="40" y1="460" x2="430" y2="460" class="wire-gnd"/>
+<text x="220" y="478" text-anchor="middle" class="label-ann">signal ground (shield / RCA sleeve)</text>
+<line x1="95" y1="244" x2="95" y2="460" class="wire-gnd"/>
+
+<!-- Stereo note -->
+<text x="340" y="505" text-anchor="middle" class="label-ann">× 2 for stereo — left and right channels identical</text>
+</svg>
