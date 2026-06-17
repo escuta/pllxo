@@ -87,7 +87,7 @@ See `bom/bom.csv` for the full BOM.
 | C_low | 22 nF | WIMA MKS2 or FKP2, 63V+ | 2 | One per channel |
 | J1–J2 | RCA socket | Chassis-mount, insulated | 2 | Inputs (L, R) |
 | J3–J6 | RCA socket | Chassis-mount, insulated | 4 | Outputs (L-HF, L-LF, R-HF, R-LF) |
-| ENC | Hammond 1590A | Die-cast aluminium | 1 | 92×38×31mm |
+| ENC | Extruded aluminium enclosure | 100×56×56mm, removable end plates | 1 | — |
 
 ## Build Notes
 
@@ -95,7 +95,7 @@ See `bom/bom.csv` for the full BOM.
 
 See `docs/wiring.md` for the full box layout and wiring diagram.
 
-The 1590A has enough panel space for 6 RCA sockets: 2 inputs on one face, 4 outputs on the opposite face.
+The 100×56×56mm extruded enclosure has two removable 56×56mm end plates — 2 RCA inputs on one, 4 RCA outputs on the other.
 
 Label the output sockets clearly: **L-HF**, **L-LF**, **R-HF**, **R-LF**.
 

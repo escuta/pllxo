@@ -2,23 +2,28 @@
 
 ## Enclosure
 
-Hammond 1590A: 92 × 38 × 31 mm die-cast aluminium.
+Extruded aluminium, 100 × 56 × 56 mm, with removable drilled end plates. This style (common in the mono_sum_box and channel_router builds) has two flat aluminium end plates that unscrew from the extrusion body, making drilling and filing clean and straightforward.
 
-Two faces available for panel-mount sockets. Use the two short (38mm) end faces:
-- **Input face:** 2 × RCA sockets (L in, R in)
-- **Output face:** 4 × RCA sockets (L-HF, L-LF, R-HF, R-LF)
+Internal width at the end faces is approximately 52–53 mm after wall thickness.
+
+- **Input face (rear plate):** 2 × RCA sockets (L in, R in)
+- **Output face (front plate):** 4 × RCA sockets (L-HF, L-LF, R-HF, R-LF)
 
 ## Panel Layout
 
-```
-INPUT FACE (2 sockets)          OUTPUT FACE (4 sockets)
+End plates are 56 × 56 mm. Use a step drill; deburr inside before assembly.
 
-  +------------------+            +------------------+
-  |                  |            |                  |
-  |   [L-in] [R-in]  |            | [L-HF] [L-LF]   |
-  |                  |            | [R-HF] [R-LF]   |
-  +------------------+            +------------------+
 ```
+INPUT PLATE (56×56mm, 2 sockets)    OUTPUT PLATE (56×56mm, 4 sockets)
+
+  +------------------+                +------------------+
+  |                  |                |                  |
+  |  [L-in] [R-in]   |                | [L-HF]  [R-HF]  |
+  |                  |                | [L-LF]  [R-LF]  |
+  +------------------+                +------------------+
+```
+
+Suggested centres for 4-socket plate: 14mm and 42mm from left edge, 18mm and 38mm from bottom edge — gives ~14mm clearance between socket flanges with standard 12mm-flange RCAs.
 
 Label each socket with a paint marker or engraved label.
 
@@ -62,14 +67,9 @@ Keep all internal wiring short. If any run exceeds ~30 mm, use shielded wire wit
 
 ## Socket Drilling
 
-RCA chassis sockets typically require a **9 mm** or **3/8 inch** hole. Check your specific socket before drilling.
+RCA chassis sockets typically require a **9 mm** hole. Check your specific socket before drilling — step drill to size, then file if needed.
 
-Recommended layout for the 38 mm face (2 sockets):
-- Centre holes at 10 mm and 28 mm from one edge, vertically centred
-
-Recommended layout for the 92 mm face (4 sockets) — but note the 1590A long face is only 31 mm tall, so use the 92 mm wide × 31 mm tall face with care:
-- Better to use the lid face (92 × 38 mm) for the 4-output side if clearance is tight
-- Or consider a slightly larger enclosure: Hammond 1590B (111 × 60 × 31 mm) gives more panel room
+The end plates unscrew from the extrusion, making it easy to clamp them flat for drilling. Mark centres with a centre punch before drilling to prevent the bit walking on the aluminium surface.
 
 ## Verification Before Use
 
